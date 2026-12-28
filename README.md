@@ -2,7 +2,7 @@
 
 ![Banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&text=athul-2003&height=120&section=header&fontSize=40&animation=twinkling)
 
-🚀 **Computer Science Graduate | Generative AI Developer | Python & AI Enthusiast | Ex-AI Intern @Infosys Springboard | Agentic AI Explorer**  
+🚀 **Computer Science Undergraduate | Generative AI Developer | Python & AI Enthusiast | Ex-AI Intern @Infosys Springboard | Agentic AI Explorer**  
 💡 Passionate about solving real-world problems with cutting-edge AI.
 
 ---
