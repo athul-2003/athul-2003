@@ -2,7 +2,7 @@
 
 ![Banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&text=athul-2003&height=120&section=header&fontSize=40&animation=twinkling)
 
-🚀 **Software Engineer | AI-Native SaaS & Multi-Agent Systems | FastAPI, LangGraph & React**  
+🚀 **Ex-Software Engineer @ SayOne | McKinsey Forward ’25 Alumnus | Generative AI Developer | LangGraph & FastAPI**  
 💡 Passionate about solving real-world problems with cutting-edge AI.
 
 ---
