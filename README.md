@@ -51,10 +51,10 @@ If it blends creativity, intelligence, and technology, I’m probably all over i
 - 🏢 [Beco AI / Madcrow](https://www.linkedin.com/in/h-athulkrishnan/details/projects/)
   *Production multi-tenant SaaS platform with LangGraph-powered venue navigation, RAG FAQ, and Shopify commerce assistants across WhatsApp, web, and REST channels.*
 
-- 🚀 [StartSmart](https://github.com/athul-2003)
+- 🚀 [StartSmart](https://github.com/athul-2003/Crewai-projects/tree/main/StartSmart)
   *Five-agent startup evaluation system using CrewAI, LangChain, Mistral, and SerperDevTool for market research and strategic validation.*
 
-- 🌍 [CultureCompass](https://github.com/athul-2003)
+- 🌍 [CultureCompass](https://github.com/athul-2003/Crewai-projects/tree/main/cultural_explorer)
   *Multi-agent cultural intelligence engine using CrewAI and Google Gemini to generate localized travel, history, etiquette, and culinary insights.*
 
 - 📝 [Resume ATS System](https://github.com/athul-2003/Resume-ATS-System)
