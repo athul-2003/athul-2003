@@ -48,7 +48,7 @@ If it blends creativity, intelligence, and technology, I’m probably all over i
 
 ## 🌟 Featured Projects
 
-- 🏢 [Beco AI / Madcrow](https://github.com/athul-2003)
+- 🏢 [Beco AI / Madcrow](https://www.linkedin.com/in/h-athulkrishnan/details/projects/)
   *Production multi-tenant SaaS platform with LangGraph-powered venue navigation, RAG FAQ, and Shopify commerce assistants across WhatsApp, web, and REST channels.*
 
 - 🚀 [StartSmart](https://github.com/athul-2003)
