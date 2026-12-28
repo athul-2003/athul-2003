@@ -2,7 +2,7 @@
 
 ![Banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&text=athul-2003&height=120&section=header&fontSize=40&animation=twinkling)
 
-🚀 **Computer Science Undergraduate | Generative AI Developer | Python & AI Enthusiast | Ex-AI Intern @Infosys Springboard | Agentic AI Explorer**  
+🚀 **Software Engineer | AI-Native SaaS & Multi-Agent Systems | FastAPI, LangGraph & React**  
 💡 Passionate about solving real-world problems with cutting-edge AI.
 
 ---
@@ -25,9 +25,9 @@ If it blends creativity, intelligence, and technology, I’m probably all over i
   <img src="https://img.shields.io/badge/Faiss-005571?style=for-the-badge&logoColor=white"/>
 </p>
 
-- **LLMs & NLP**: LLMs, NLP, Agentic AI, CrewAI  
-- **Platforms/Libraries**: HuggingFace, groq, Streamlit, Faiss  
-- **Rapid Prototyping**: Python
+- **LLMs & NLP**: LangChain, LangGraph, CrewAI, LLMs, NLP, Prompt Engineering  
+- **AI Platforms**: Hugging Face, Groq, Qdrant, MCP  
+- **Backend & Data**: FastAPI, PostgreSQL, Redis, Celery, pytest
 
 ---
 
@@ -41,33 +41,39 @@ If it blends creativity, intelligence, and technology, I’m probably all over i
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 </p>
 
-- **Frontend:** HTML5, CSS3, JavaScript, Bootstrap  
-- **Database:** MySQL
+- **Frontend:** React, JavaScript, HTML5, CSS3, Tailwind  
+- **Backend & Databases:** Django, FastAPI, PostgreSQL, SQLite, Redis
 
 ---
 
 ## 🌟 Featured Projects
 
-- 📝 [Resume ATS System](https://github.com/athul-2003/Resume-ATS-System)  
-  *ResumeATS is an AI application that allows users to upload PDF resumes, extract text from them, and analyze the extracted text using the Google Gemini API. The application is built using Python, Streamlit, and PyPDF2, and it leverages the power of Google Gemini for text analysis.*
+- 🏢 [Beco AI / Madcrow](https://github.com/athul-2003)
+  *Production multi-tenant SaaS platform with LangGraph-powered venue navigation, RAG FAQ, and Shopify commerce assistants across WhatsApp, web, and REST channels.*
 
-- 🤖 RAG Chatbot Projects  
-  &nbsp;&nbsp;&nbsp;• [Medi-AI Chatbot](https://github.com/athul-2003/Medi-AI-Chatbot)  
-  &nbsp;&nbsp;&nbsp;• [Simple RAG Chatbot](https://github.com/athul-2003/Simple_RAG_Chatbot)  
-  *Retrieval-Augmented Generation chatbots for dynamic, knowledge-driven conversations.*
+- 🚀 [StartSmart](https://github.com/athul-2003)
+  *Five-agent startup evaluation system using CrewAI, LangChain, Mistral, and SerperDevTool for market research and strategic validation.*
 
-- 📚 [Imagery Story Teller](https://github.com/athul-2003/Imagery-Storyteller)  
-  *Bringing stories to life with the power of images and AI.*
+- 🌍 [CultureCompass](https://github.com/athul-2003)
+  *Multi-agent cultural intelligence engine using CrewAI and Google Gemini to generate localized travel, history, etiquette, and culinary insights.*
+
+- 📝 [Resume ATS System](https://github.com/athul-2003/Resume-ATS-System)
+  *AI resume optimization tool using Google Gemini for ATS compliance and job-description alignment.*
+
+- 📚 [Imagery Story Teller](https://github.com/athul-2003/Imagery-Storyteller)
+  *Gemini vision application that turns images into dynamic, AI-generated stories.*
 
 ---
 
 ## 🏄‍♂️ About Me
 
-I build practical AI applications across LLMs, RAG, agentic workflows, and generative AI, with experience in Python, Streamlit, CrewAI, and Hugging Face.
+Software Engineer with production experience building AI-native SaaS platforms and full-stack systems. I focus on reliable LLM applications, RAG pipelines, agent orchestration, and measurable business outcomes.
 
-- 👨‍💻 Exploring the frontiers of AI, one project at a time.
-- 🧰 Building across the stack with a focus on AI: from practical prototypes to focused, end-to-end solutions.
-- ✨ Love building solutions that make a real difference.
+- 🎓 B.Tech in Computer Science, CGPA 8.77/10
+- 🏆 Rockstar of the Month at SayOne Technologies for contributions to the Beco AI ecosystem
+- 🤖 Experience with LangGraph, LangChain, CrewAI, FastAPI, React, PostgreSQL, Redis, and Qdrant
+- 🔬 Infosys Springboard hate-speech pipeline achieved 94.11% accuracy
+- 📚 Google AI Professional Certificate and Google AI/Prompting Essentials certifications
 
 ---
 
