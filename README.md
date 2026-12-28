@@ -2,7 +2,7 @@
 
 ![Banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&text=athul-2003&height=120&section=header&fontSize=40&animation=twinkling)
 
-🚀 **Student | Generative AI Developer | Python & AI Enthusiast | Ex-AI Intern @Infosys Springboard | Agentic AI Explorer**  
+🚀 **Computer Science Graduate | Generative AI Developer | Python & AI Enthusiast | Ex-AI Intern @Infosys Springboard | Agentic AI Explorer**  
 💡 Passionate about solving real-world problems with cutting-edge AI.
 
 ---
@@ -63,7 +63,7 @@ If it blends creativity, intelligence, and technology, I’m probably all over i
 
 ## 🏄‍♂️ About Me
 
-Currently diving deeper into Agentic AI architectures and LLM-based applications, I’m eager to contribute to impactful, future-focused projects at the intersection of creativity, intelligence, and technology.
+I build practical AI applications across LLMs, RAG, agentic workflows, and generative AI, with experience in Python, Streamlit, CrewAI, and Hugging Face.
 
 - 👨‍💻 Exploring the frontiers of AI, one project at a time.
 - 🧰 Building across the stack with a focus on AI: from practical prototypes to focused, end-to-end solutions.
