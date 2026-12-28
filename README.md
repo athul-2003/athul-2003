@@ -66,7 +66,7 @@ If it blends creativity, intelligence, and technology, I’m probably all over i
 Currently diving deeper into Agentic AI architectures and LLM-based applications, I’m eager to contribute to impactful, future-focused projects at the intersection of creativity, intelligence, and technology.
 
 - 👨‍💻 Exploring the frontiers of AI, one project at a time.
-- 🧰 Trying to be a generalist, not just a specialist — _“Jack of all trades, master of none”_ is my superpower!
+- 🧰 Building across the stack with a focus on AI: from practical prototypes to focused, end-to-end solutions.
 - ✨ Love building solutions that make a real difference.
 
 ---
